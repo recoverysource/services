@@ -1,6 +1,8 @@
 Recovery Source: Services
 =========================
 
+**Project Archived:** It turns out that most AA organizations are not concerned with hosting costs, meaning this project filled a niche need. Active development is not required to continue supporting these few users, and so the project is being archived--for lack of interest. If anyone wants to change that, feel free to prod. The domain can be handed to any responsible party.
+
 This repository provides a "standardized" solution to test, deploy, and maintain
 various web "services" provided by [Recovery Source](https://handbook.recoverysource.net/).
 
